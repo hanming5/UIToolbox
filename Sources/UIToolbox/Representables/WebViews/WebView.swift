@@ -7,8 +7,8 @@
 //
 
 import SwiftUI
-import WebKit
 #if targetEnvironment(macCatalyst) || os(iOS)
+import WebKit
 /// A `UIViewRepresentable` of `WKWebView` that can be used in SwiftUI
 public struct WebView: UIViewRepresentable {
     public func makeCoordinator() -> WebView.Coordinator {
